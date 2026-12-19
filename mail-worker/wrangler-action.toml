@@ -1,3 +1,4 @@
+# Keep the existing custom domain managed in the Cloudflare dashboard.
 name = "${NAME}"
 main = "src/index.js"
 compatibility_date = "2025-06-04"

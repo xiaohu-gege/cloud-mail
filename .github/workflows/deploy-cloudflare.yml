@@ -15,7 +15,6 @@ jobs:
 
     env:
       NAME: ${{ secrets.NAME || vars.NAME || 'cloud-mail' }}
-      CUSTOM_DOMAIN: ${{ secrets.CUSTOM_DOMAIN || vars.CUSTOM_DOMAIN }}
       DOMAIN: ${{ secrets.DOMAIN || vars.DOMAIN }}
       ADMIN: ${{ secrets.ADMIN || vars.ADMIN }}
       PASSWORD: ${{ secrets.PASSWORD || vars.PASSWORD }}
@@ -100,10 +99,6 @@ jobs:
             sed -i '/^project_link = /d' "$CONFIG_FILE"
           fi
           
-          if [ -n "$CUSTOM_DOMAIN" ]; then
-            printf '\n[[routes]]\npattern = "%s"\ncustom_domain = true\n' "$CUSTOM_DOMAIN" >> "$CONFIG_FILE"
-          fi
-
           if [ -n "$EMAIL" ]; then
             cat >> "$CONFIG_FILE" <<'EOF'
 
