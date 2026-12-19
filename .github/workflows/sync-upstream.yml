@@ -1,14 +1,7 @@
 name: Sync Cloud Mail upstream
 
 on:
-  schedule:
-    - cron: '17 20 * * *'
   workflow_dispatch:
-  push:
-    branches: [main]
-    paths:
-      - '.github/workflows/sync-upstream.yml'
-      - '.github/scripts/sync-upstream.sh'
 
 permissions: {}
 
