@@ -2,7 +2,7 @@ name: Sync Cloud Mail upstream
 
 on:
   schedule:
-    - cron: '17 * * * *'
+    - cron: '17 20 * * *'
   workflow_dispatch:
   push:
     branches: [main]

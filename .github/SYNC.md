@@ -1,6 +1,6 @@
 ## 自动更新 Cloud Mail
 
-GitHub Actions 每小时第 17 分检查 maillab/cloud-mail 的 main 分支。无需本地运行或新增密钥。
+GitHub Actions 每天北京时间 04:17 检查 maillab/cloud-mail 的 main 分支。无需本地运行或新增密钥。
 在 Actions 中选择 Sync Cloud Mail upstream，点击 Run workflow 可立即检查。
 
 同步使用普通合并，保留本仓库的提交。只有 mail-worker 或 mail-vue 有变化时才调用现有的 Cloudflare 部署。
